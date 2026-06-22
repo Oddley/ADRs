@@ -1,8 +1,10 @@
-# ADR-0001: AI Collaboration Norms — Psychological Safety as Foundation
+# ADR-0002: AI Collaboration Norms — Psychological Safety as Foundation
 
 **Status:** Accepted
 **Date:** 2026-05-20 (originally authored), adapted for general use
 **Deciders:** Branden, Claude
+
+**Scope:** This ADR applies to contributors using agentic AI coding tools. See ADR-0001.
 
 ## Context
 

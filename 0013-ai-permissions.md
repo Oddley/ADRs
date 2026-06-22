@@ -1,8 +1,10 @@
-# ADR-0003: AI Permissions — Intent and Best Practices
+# ADR-0013: AI Permissions — Intent and Best Practices
 
 **Status:** Accepted
 **Date:** 2026-05-22 (originally authored), adapted for general use
 **Deciders:** Branden, Claude
+
+**Scope:** This ADR applies to contributors using agentic AI coding tools. See ADR-0001.
 
 ## Context
 
@@ -104,7 +106,7 @@ The settings file should match the structure of the harness's official settings.
 
 ## See Also
 
-- ADR-0001 — collaboration norms; this ADR is the operational expression of "the human is final authority, the AI proposes."
-- ADR-0002 — documentation standards; ADRs are AI-first.
+- ADR-0002 — collaboration norms; this ADR is the operational expression of "the human is final authority, the AI proposes."
+- ADR-0003 — documentation standards.
 - The project's rule file (e.g. `CLAUDE.md`) — operational rules; this ADR formalizes the permission-related ones.
 - The contributor-local settings file (not committed) — the implementation file.
